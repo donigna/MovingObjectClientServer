@@ -1,0 +1,11 @@
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\bin\Debug\net472\MovingObjectServer.exe.config
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\bin\Debug\net472\MovingObjectServer.exe
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\bin\Debug\net472\MovingObjectServer.pdb
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.csproj.AssemblyReference.cache
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.csproj.SuggestedBindingRedirects.cache
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.Form1.resources
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.csproj.GenerateResource.cache
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.csproj.CoreCompileInputs.cache
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.exe
+D:\Kuliah\Semester 5\MovingObjectClientServer\MovingObjectServer\obj\Debug\net472\MovingObjectServer.pdb

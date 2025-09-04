@@ -1,0 +1,2 @@
+D:\Kuliah\Semester 5\NetworkProgramming\MovingObject\obj\Debug\MovingObject.csproj.AssemblyReference.cache
+D:\Kuliah\Semester 5\NetworkProgramming\MovingObject\obj\Debug\MovingObject.csproj.SuggestedBindingRedirects.cache
